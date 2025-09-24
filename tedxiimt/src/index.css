@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+/* App theme tokens */
+:root {
+  --brand-red: #e11d48; /* rose-600 */
+}
+
+/* Base */
+html, body, #root {
+  height: 100%;
+}
+body {
+  @apply bg-black text-white antialiased;
+}
+
+/* Utilities */
+.gradient-x {
+  background-image: radial-gradient(1200px 600px at 10% 10%, rgba(225, 29, 72, .15), transparent 60%),
+                    radial-gradient(900px 500px at 90% 20%, rgba(255,255,255,.06), transparent 60%);
+}
+
+.glass {
+  @apply bg-white/5 backdrop-blur-md border border-white/10;
+}
